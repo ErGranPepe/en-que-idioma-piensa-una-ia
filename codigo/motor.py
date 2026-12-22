@@ -39,6 +39,8 @@ class Pesos:
         self.config = json.loads(self.texto('config.json'))
         if 'model.safetensors.index.json' in self.arbol:
             self.mapa = json.loads(self.texto('model.safetensors.index.json'))['weight_map']
+        elif 'pytorch_model.bin.index.json' in self.arbol:       # formato antiguo de PyTorch (copias de Llama 2)
+            self.mapa = json.loads(self.texto('pytorch_model.bin.index.json'))['weight_map']
         else:
             f = self.traer('model.safetensors')
             with safe_open(f, 'pt') as a:
@@ -104,6 +106,9 @@ class Pesos:
     def tensor(self, nombre):
         f = self.mapa[nombre]
         p = self._asegura(f)
+        if f.endswith('.bin'):                                   # solo números: weights_only no deja ejecutar nada
+            if f not in self.abiertos: self.abiertos[f] = torch.load(p, mmap=True, weights_only=True, map_location='cpu')
+            return self.abiertos[f][nombre].clone()
         with safe_open(p, 'pt') as a:
             return a.get_tensor(nombre)
 
@@ -111,7 +116,8 @@ class Pesos:
         if not self.borrar:
             return
         for f in list(os.listdir(self.dir)):
-            if f.endswith('.safetensors') and f not in ficheros_usados_luego:
+            if f.endswith(('.safetensors', '.bin')) and f not in ficheros_usados_luego:
+                self.abiertos.pop(f, None)
                 os.remove(os.path.join(self.dir, f))
 
 

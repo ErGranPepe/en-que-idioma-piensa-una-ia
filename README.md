@@ -17,8 +17,8 @@ Mario Díaz Gómez, diciembre de 2026. Código, mediciones y comprobaciones hech
 - Cuentan el tamaño y la familia, y ninguno basta solo. Con las mismas 127 palabras, sin la inglesa se pierden de más, por cada 100: Llama 8B 38 [30; 47],
   Llama 70B 19 [13; 27], Salamandra 7B 20 [14; 27] y ALIA 40B 5 [1; 9]. Salamandra 2B, la más pequeña, pierde 2, pero apenas pasa por el inglés.
 - Un concepto sacado de un texto en euskera, catalán o gallego funciona trasplantado al crucigrama en español.
-- Latxa 8B es Llama 8B después de leer euskera (la Latxa más nueva ya está hecha sobre Qwen 3.5 y no entra aquí). Al escribir en euskera sin la palabra inglesa, Llama conserva 69 de cada 100 y Latxa 91, en buena parte
-  porque va más segura. En catalán y en gallego, que no son lo que leyó, empeora un poco.
+- Latxa 8B es Llama 8B después de leer euskera (la Latxa más nueva ya está hecha sobre Qwen 3.5 y no entra aquí). Al escribir en euskera sin la palabra inglesa, Llama conserva 69 de cada 100 y Latxa 91. Casi todo es que va más segura:
+  el inglés le hace casi la misma falta. Se separa en el segundo estudio, `gemelas/`, con copias que solo se diferencian en la lengua que han leído.
 
 ## Resultados
 
@@ -61,7 +61,7 @@ No estaba en el plan, salvo Latxa, que tiene el suyo (`PLAN-latxa.md`), escrito 
 - **Ministral 3 8B y el francés.** Borrar la palabra francesa tumba 10 respuestas más por cada 100 que borrar la alemana, la portuguesa o la italiana [4; 16].
 - **Vocabulario.** ALIA escribe 38 de sus 169 respuestas con una sola ficha y Llama 70B, 17 de 169. Pero Salamandra 7B usa el mismo vocabulario que ALIA y pierde 20.
 - **Borrar la española y además otra.** Hasta el 85 % de las capas, quitar además la inglesa tumba más respuestas que quitar además la francesa: 34 en Llama 3.1 8B, 41 en Qwen3 8B, 24 en Ministral 3 8B, 34 en Latxa 8B. En Salamandra 7B, 4 [−1; 10]. En ALIA y en Salamandra 2B el máximo de inglés viene después; hasta el 95 %, 5 [2; 9] y 1 [−3; 5].
-- **Latxa frente a Llama 8B.** Es el mismo modelo antes y después de leer 4,3 millones de documentos en euskera. Sin la palabra inglesa, en euskera Llama conserva 69 de cada 100 y Latxa 91: 22 más [12; 33], 86 conceptos. En español pasa de 64 a 68; en catalán, de 94 a 86; en gallego, de 80 a 72. Buena parte es que va más segura: con los 45 conceptos que los dos contestan con más del 50 % de seguridad, la diferencia es de 7, con un intervalo de −4 a 18. Se repite con `analisis/latxa.py`.
+- **Latxa frente a Llama 8B.** Es el mismo modelo antes y después de leer 4,3 millones de documentos en euskera. Sin la palabra inglesa, en euskera Llama conserva 69 de cada 100 y Latxa 91: 22 más [12; 33], 86 conceptos. En español pasa de 64 a 68; en catalán, de 94 a 86; en gallego, de 80 a 72. Casi todo es que va más segura (ver `gemelas/`): con los 45 conceptos que los dos contestan con más del 50 % de seguridad, la diferencia es de 7, con un intervalo de −4 a 18. Se repite con `analisis/latxa.py`.
 
 El plan fijaba el borrado hasta el 85 % de las capas. En ALIA y en Salamandra 2B el inglés tiene su máximo después de ese punto, así que la tabla usa el 95 %;
 las predicciones se juzgan con la medida del plan (`python3 resumen.py modelo`). Llama 70B y el borrado doble se añadieron después de ver los primeros resultados.
@@ -121,7 +121,7 @@ had right, Qwen3 8B keeps 32, Llama 3.1 8B 60, Salamandra 7B 62, Llama 3.1 70B 7
 German, Portuguese or Italian word costs less in all five. Size and model family both matter, about equally, and neither is enough on its own.
 
 Latxa 8B is Llama 3.1 8B after continued pretraining on 4.3 million Basque documents (the newest Latxa is built on Qwen 3.5 and is not covered). Writing in Basque without the English word, Llama keeps 69
-of every 100 answers and Latxa 91. Much of that gap goes away when both models are equally confident, and Latxa gets slightly worse in Catalan and Galician.
+of every 100 answers and Latxa 91. Most of the gap is confidence, not independence from English: see `gemelas/`, the second study, with twin models that differ only in the language they read next.
 
 The predictions were written down before measuring (`PLAN.md`, `PLAN-latxa.md`). The main one, that English would not matter, failed. Not peer reviewed.
 
