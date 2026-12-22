@@ -17,7 +17,7 @@ Mario Díaz Gómez, diciembre de 2026. Código, mediciones y comprobaciones hech
 - Cuentan el tamaño y la familia, y ninguno basta solo. Con las mismas 127 palabras, sin la inglesa se pierden de más, por cada 100: Llama 8B 38 [30; 47],
   Llama 70B 19 [13; 27], Salamandra 7B 20 [14; 27] y ALIA 40B 5 [1; 9]. Salamandra 2B, la más pequeña, pierde 2, pero apenas pasa por el inglés.
 - Un concepto sacado de un texto en euskera, catalán o gallego funciona trasplantado al crucigrama en español.
-- Latxa es Llama 8B después de leer euskera. Al escribir en euskera sin la palabra inglesa, Llama conserva 69 de cada 100 y Latxa 91, en buena parte
+- Latxa 8B es Llama 8B después de leer euskera (la Latxa más nueva ya está hecha sobre Qwen 3.5 y no entra aquí). Al escribir en euskera sin la palabra inglesa, Llama conserva 69 de cada 100 y Latxa 91, en buena parte
   porque va más segura. En catalán y en gallego, que no son lo que leyó, empeora un poco.
 
 ## Resultados
@@ -120,7 +120,7 @@ before the Spanish one. Then the English word is projected out of the residual s
 had right, Qwen3 8B keeps 32, Llama 3.1 8B 60, Salamandra 7B 62, Llama 3.1 70B 76 and ALIA 40B, Spain's public model, 93. Projecting out the French,
 German, Portuguese or Italian word costs less in all five. Size and model family both matter, about equally, and neither is enough on its own.
 
-Latxa is Llama 3.1 8B after continued pretraining on 4.3 million Basque documents. Writing in Basque without the English word, Llama keeps 69
+Latxa 8B is Llama 3.1 8B after continued pretraining on 4.3 million Basque documents (the newest Latxa is built on Qwen 3.5 and is not covered). Writing in Basque without the English word, Llama keeps 69
 of every 100 answers and Latxa 91. Much of that gap goes away when both models are equally confident, and Latxa gets slightly worse in Catalan and Galician.
 
 The predictions were written down before measuring (`PLAN.md`, `PLAN-latxa.md`). The main one, that English would not matter, failed. Not peer reviewed.
