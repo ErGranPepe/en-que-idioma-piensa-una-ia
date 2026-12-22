@@ -8,8 +8,9 @@ const LEN = ['eu', 'ca', 'gl', 'es'], NOM = { eu: 'euskera', ca: 'catalán', gl:
 const F = id => D.familias.find(f => f.id === id), movil = () => innerWidth < 900, ex = v => Math.exp(Math.abs(v));
 const S = { paso: 0, fam: 'llama', l: 'eu', w: 'milk', dicho: null, libre: false }, ms = COLS.map(g => ({ id: g, capas: F('llama').capas }));
 await Promise.all([document.fonts.load('800 40px Archivo'), document.fonts.load('500 40px Archivo')]).catch(() => 0);
-const E = await crea($('#c'), ms, { movil: movil(), dpr: +(q.get('dpr') || Math.min(devicePixelRatio || 1, movil() ? 2 : 1.75)), conserva: q.has('film') });
 $('#estudio').innerHTML = estudio(D);
+const E = await crea($('#c'), ms, { movil: movil(), dpr: +(q.get('dpr') || Math.min(devicePixelRatio || 1, movil() ? 2 : 1.75)), conserva: q.has('film') }).catch(() => null);
+if (!E) { $('#ficha').innerHTML = `<p>La que ha leído euskera es la C. Este navegador no puede mover la roca en 3D, pero el estudio entero está aquí debajo.</p><div class="fila"><button class="boton" id="baja">Ver el estudio</button></div>`; $('#baja').onclick = () => $('#estudio').scrollIntoView(); window.listo = 2; await new Promise(() => 0); }      // sin 3D se queda la foto y el estudio se lee igual
 window.E = E; window.S = S;
 
 // ---- datos de cada testigo
@@ -76,4 +77,4 @@ addEventListener('resize', () => { encaja(); Object.assign(E.pose, PASOS[S.paso]
 Object.assign(E.pose, lejos()); paso(+(q.get('paso') || 0)); if (q.has('libre')) { if (q.get('fam')) familia(q.get('fam')); S.l = q.get('l') || 'eu'; S.w = q.get('w') || 'milk'; libre(); }
 if (!q.has('film')) { const rueda = () => { if (scrollY < innerHeight) pulso(); requestAnimationFrame(rueda); }; rueda(); } else window.cuadro = t => { T_ = t; pide = true; pulso(); };
 if (q.has('film')) window.TALLER = { familia, media, palabra, entera, delPrimero, COLS, NOM, D, E, S };
-window.paso = paso; window.listo = 1;
+if (q.has('film')) $('#c').style.transition = 'none'; $('#sala').classList.add('lista'); window.paso = paso; window.listo = 1;

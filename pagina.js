@@ -8,8 +8,9 @@ const med = v => v.reduce((a, b) => a + b, 0) / v.length, cap = (m, g = 'cruc_es
 const cual = id => ms.findIndex(m => m.id === id), LL = cual('llama8'), QW = ms.findIndex(m => m.chino), LX = cual('latxa8'), ES = cual('alia40') >= 0 ? cual('alia40') : cual('s7'), est = LL;
 await Promise.all([document.fonts.load('800 40px Archivo'), document.fonts.load('500 40px Archivo')]).catch(() => 0);
 const movil = () => innerWidth < 900;
-const E = await crea($('#c'), ms, { movil: movil(), dpr: +(q.get('dpr') || Math.min(devicePixelRatio || 1, movil() ? 2 : 1.75)), conserva: q.has('film') });
 $('#estudio').innerHTML = estudio(D);
+const E = await crea($('#c'), ms, { movil: movil(), dpr: +(q.get('dpr') || Math.min(devicePixelRatio || 1, movil() ? 2 : 1.75)), conserva: q.has('film') }).catch(() => null);
+if (!E) { $('#ficha').innerHTML = `<p>Este navegador no puede mover la roca en 3D. El estudio entero está aquí debajo.</p><div class="fila"><button class="boton" id="baja">Ver el estudio</button></div>`; $('#baja').onclick = () => $('#estudio').scrollIntoView(); window.listo = 2; await new Promise(() => 0); }      // sin 3D se queda la foto y el estudio se lee igual
 const VV = window.VIVO ? await import(VIVO.base + 'vivo.js').catch(() => null) : null, hayVivo = !!VV && await VV.puede();
 const S = { paso: 0, m: est, p: 'wedding', l: 0, quita: 0, libre: false };
 window.E = E; window.S = S;
@@ -105,4 +106,4 @@ addEventListener('resize', () => { encaja(); Object.assign(E.pose, PASOS[S.paso]
 Object.assign(E.pose, E.vista.todo()); const ini = +(q.get('paso') || 0); paso(ini); if (q.has('libre')) libre(+q.get('libre'), q.get('p') || 'wedding');
 if (!q.has('film')) { const rueda = () => { if (scrollY < innerHeight) pulso(); requestAnimationFrame(rueda); }; rueda(); } else window.cuadro = t => { T_ = t; pide = true; pulso(); };
 window.salta = l => { anim = []; const m = ms[S.m]; Object.assign(E.pose, E.vista.uno(S.m, 0, movil() ? 9.6 : 21)); S.sigue = true; sonda(l); };
-window.listo = 1;
+if (q.has('film')) $('#c').style.transition = 'none'; $('#sala').classList.add('lista'); window.listo = 1;
