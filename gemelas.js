@@ -1,4 +1,4 @@
-// Cuatro gemelas: la roca del primer estudio, ahora con la misma IA de partida y cuatro lecturas distintas.
+// Cuatro IA gemelas: la roca del primer estudio, ahora con la misma IA de partida y cuatro lecturas distintas.
 import { crea } from './escena.js';
 import D from './datos-gemelas.js';
 import { estudio } from './gemelas-estudio.js';
