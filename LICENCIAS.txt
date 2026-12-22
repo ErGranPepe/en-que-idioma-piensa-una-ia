@@ -1,0 +1,9 @@
+¿En qué idioma piensa una IA? · Mario Díaz Gómez, 2026
+Código de la página: MIT. Textos y datos: CC BY 4.0.
+
+De otros autores:
+- three.js (three.core.min.js, three.module.min.js): MIT, © Three.js Authors. https://threejs.org
+- Archivo (archivo.woff2): SIL Open Font License 1.1, © The Archivo Project Authors. https://github.com/Omnibus-Type/Archivo
+- Salamandra 2B, del Barcelona Supercomputing Center: Apache License 2.0. https://huggingface.co/BSC-LT/salamandra-2b
+  vivo/entrada.*.bin, vivo/salida.*.bin, vivo/normas.bin y vivo/quita_*.bin salen de sus pesos, convertidos a menos bits o recombinados.
+  Los demás pesos los baja el navegador directamente de Hugging Face, sin cambios.
