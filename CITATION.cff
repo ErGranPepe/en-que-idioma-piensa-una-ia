@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "¿En qué idioma piensa una IA?"
+message: "Si usas estos datos o este código, cítalo así."
+type: dataset
+authors:
+  - given-names: Mario
+    family-names: Díaz Gómez
+date-released: "2026-12-22"
+keywords: [modelos de lenguaje, interpretabilidad, español, ALIA, logit lens]
+license: MIT

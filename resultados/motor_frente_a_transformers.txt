@@ -1,0 +1,29 @@
+### BSC-LT/salamandra-2b
+BSC-LT/salamandra-2b bajado en 1 s versión f3a6092c93
+motor 9.1 s
+'El animal doméstico que ladra: "' -> 'per' 0.874 | motor 'per' 0.872 | dif. total de prob. 0.0028
+'El satélite que gira alrededor de la Tierra: "' -> 'sat' 0.093 | motor 'sat' 0.092 | dif. total de prob. 0.0174
+'Bebida blanca que dan las vacas: "' -> 'le' 0.772 | motor 'le' 0.767 | dif. total de prob. 0.0072
+error relativo máximo por capa 0.0083 | variante nula frente al original 0.00754 | misma palabra elegida 3 de 3
+### Qwen/Qwen3-1.7B-Base
+Qwen/Qwen3-1.7B-Base bajado en 20 s versión ea980cb0a6
+motor 1.1 s
+'El animal doméstico que ladra: "' -> 'per' 0.787 | motor 'per' 0.787 | dif. total de prob. 0.0017
+'El satélite que gira alrededor de la Tierra: "' -> 'sat' 0.590 | motor 'sat' 0.583 | dif. total de prob. 0.0073
+'Bebida blanca que dan las vacas: "' -> 'le' 0.661 | motor 'le' 0.658 | dif. total de prob. 0.0033
+error relativo máximo por capa 0.0043 | variante nula frente al original 0.00591 | misma palabra elegida 3 de 3
+### unsloth/Llama-3.2-1B
+unsloth/Llama-3.2-1B bajado en 17 s versión 9535bd9b1d
+motor 0.8 s
+'El animal doméstico que ladra: "' -> 'per' 0.473 | motor 'per' 0.472 | dif. total de prob. 0.0029
+'El satélite que gira alrededor de la Tierra: "' -> 'sat' 0.169 | motor 'sat' 0.168 | dif. total de prob. 0.0099
+'Bebida blanca que dan las vacas: "' -> 'le' 0.570 | motor 'le' 0.556 | dif. total de prob. 0.0149
+error relativo máximo por capa 0.0026 | variante nula frente al original 0.00769 | misma palabra elegida 3 de 3
+### mistralai/Ministral-3-3B-Base-2512
+mistralai/Ministral-3-3B-Base-2512 bajado en 52 s versión 6f9c4b12a9
+motor 5.6 s
+'El animal doméstico que ladra: "' -> 'per' 0.963 | motor 'per' 0.962 | dif. total de prob. 0.0008
+'El satélite que gira alrededor de la Tierra: "' -> 'l' 0.670 | motor 'l' 0.679 | dif. total de prob. 0.0100
+'Bebida blanca que dan las vacas: "' -> 'le' 0.926 | motor 'le' 0.931 | dif. total de prob. 0.0049
+error relativo máximo por capa 0.0134 | variante nula frente al original 0.00840 | misma palabra elegida 3 de 3
+### fin
