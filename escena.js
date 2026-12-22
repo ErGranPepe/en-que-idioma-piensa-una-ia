@@ -99,6 +99,9 @@ normal=abulta(-vViewPosition,normal,-.085*gRa-.20*gHu-.035*gTx+.02*max(gAz,gRo),
     const x = cv.getContext('2d'), sx = X / (.52 * 2 * Math.PI * R0), sy = H / LARGO; x.fillStyle = '#000'; x.fillRect(0, 0, X, H); x.save(); x.translate(X / 2, H - desde * sy); x.scale(sx, sy); x.rotate(-Math.PI / 2); x.scale(.01, .01);
     x.textBaseline = 'middle'; x.fillStyle = '#fff'; x.font = '800 250px Archivo, sans-serif'; const w = x.measureText(a).width; x.font = '500 185px Archivo, sans-serif'; const w2 = x.measureText(b).width, k = Math.min(1, 3350 / (w + 90 + w2)); x.scale(k, k);
     x.font = '800 250px Archivo, sans-serif'; x.fillText(a, 0, 8); x.font = '500 185px Archivo, sans-serif'; x.fillText(b, w + 90, 14); x.restore(); tx.needsUpdate = true; }
+  function letra(i, t, desde = 7) {                              // una letra sola, grande y derecha, cerca del pie
+    const { cv, tx } = lienzos[i], H = 2048, X = 384; if (cv.width !== X || cv.height !== H) { cv.width = X; cv.height = H; tx.dispose(); }
+    const x = cv.getContext('2d'), sx = X / (.52 * 2 * Math.PI * R0), sy = H / LARGO; x.fillStyle = '#000'; x.fillRect(0, 0, X, H); x.save(); x.translate(X / 2, H - desde * sy); x.scale(sx * .01, sy * .01); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = '#fff'; x.font = '800 420px Archivo, sans-serif'; x.fillText(t, 0, 0); x.restore(); tx.needsUpdate = true; }
   const sinPalabras = i => { const { cv, tx } = lienzos[i]; if (cv.width === 8) return; tx.dispose(); cv.width = cv.height = 8; tx.needsUpdate = true; };
 
   // ---- cámara: se dice qué hay que ver (centro x,z, ancho visible y alto visible) y desde qué inclinación
@@ -111,7 +114,7 @@ normal=abulta(-vViewPosition,normal,-.085*gRa-.20*gHu-.035*gTx+.02*max(gAz,gRo),
   const proyecta = (x, y, z) => { const v = new T.Vector3(x, y, z).project(cam); return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * Hh]; };
   let sombra = true;
   function pinta() { camara(); if (sombra) { r.shadowMap.needsUpdate = true; sombra = false; } r.render(esc, cam); }
-  const vista = { todo: () => ({ x: 0, z: zM, w: ancho * 1.07 + 5.5, h: zL + 6, inc: .30, giro: 0 }), uno: (i, z = 0, w = 10.5) => ({ x: x0(i), z, w, h: 1, inc: .34, giro: 0 }) };
+  const vista = { todo: () => ({ x: 0, z: zM, w: ancho * 1.07 + 5.5, h: zL + 6, inc: .30, giro: 0 }), uno: (i, z = 0, w = 10.5) => ({ x: x0(i), z, w, h: 1, inc: .34, giro: 0 }), juntos: (z, w = ancho + .5) => ({ x: 0, z, w, h: 1, inc: .34, giro: 0 }) };
   const zDe = (i, l) => LARGO / 2 - (l + .5) / modelos[i].capas * LARGO;
-  return { r, esc, cam, pose, testigos, comun, P0, P1, pon, palabras, rotula, sinPalabras, medida, pinta, proyecta, vista, zDe, x0, anillo, LARGO, R0, zA, zB, ancho, sombrea: () => sombra = true, prepara: () => r.compileAsync ? r.compileAsync(esc, cam) : 0 };
+  return { r, esc, cam, pose, testigos, comun, P0, P1, pon, palabras, rotula, letra, sinPalabras, medida, pinta, proyecta, vista, zDe, x0, anillo, LARGO, R0, zA, zB, ancho, sombrea: () => sombra = true, prepara: () => r.compileAsync ? r.compileAsync(esc, cam) : 0 };
 }
