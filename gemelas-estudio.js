@@ -71,6 +71,7 @@ export function estudio(D) {
   <li>En la familia de Llama, la copia vasca es anterior a las otras tres.</li>
   <li>La lente traduce estados intermedios con el vocabulario final. Por eso no me fío solo de lo que se lee y además opero.</li>
   <li>No ha pasado revisión por pares.</li></ul>
+  <p><b>¿Y empezando de cero?</b> Lo medí después, en la <a href="mezclas/">tercera parte</a>, con la misma IA entrenada seis veces con más o menos inglés. Tampoco se suelta.</p>
   <h2>De dónde vengo</h2><p>Las copias y la receta son de <a href="https://arxiv.org/abs/2603.28263">Valero y otros, del centro HiTZ</a>. <a href="https://arxiv.org/abs/2408.10811">Zhong y otros</a> miraron con la lente un Llama 2 que había seguido leyendo en japonés y vieron que por dentro usaba las dos lenguas, el inglés y el japonés. Lo que no he encontrado hecho es quitarles la palabra inglesa a copias iguales que solo se diferencian en la lengua que han leído. Si lo conoces, o si ves un fallo, <a href="https://www.linkedin.com/in/mario-diaz-gomez">escríbeme</a> y lo corrijo.</p>
   <p>El código, las mediciones y las comprobaciones están hechos con Claude, de Anthropic, con dos núcleos y 16 GB de memoria. Las cuentas principales las hice dos veces, con dos programas escritos por separado.</p>
   ${window.REPO ? `<h3>Para repetirlo</h3><p>El código, los resultados sin procesar y el plan fijado antes de medir están en <a href="${window.REPO}/tree/main/gemelas">GitHub</a>.</p>` : ''}
