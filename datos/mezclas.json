@@ -1,0 +1,1381 @@
+{
+ "cruc_es_95": {
+  "tarea": "cruc_es",
+  "suelta": "95",
+  "modelos": {
+   "en": {
+    "nombre": "Solo inglés",
+    "mezcla": 100,
+    "tam": "2B",
+    "capa": 23,
+    "capas": 24,
+    "commit": "47007a4556d5284330fb02e678ac60f4a0bd9b8c",
+    "aciertos": 11.111,
+    "n": 19,
+    "pierde": [
+     1.805,
+     1.341,
+     2.376,
+     19
+    ],
+    "divide": 6.08,
+    "aguanta": [
+     36.842,
+     15.789,
+     57.895,
+     19
+    ],
+    "partida": [
+     -0.638,
+     -1.203,
+     -0.006,
+     19
+    ],
+    "ingles_pico": 42.753,
+    "pierde_fr": 0.471,
+    "pierde_azar": -0.037
+   },
+   "9010": {
+    "nombre": "90-10",
+    "mezcla": 90,
+    "tam": "2B",
+    "capa": 23,
+    "capas": 24,
+    "commit": "fd88d9aaac5445fdf57d98496a6792687343e280",
+    "aciertos": 44.444,
+    "n": 76,
+    "pierde": [
+     2.337,
+     2.005,
+     2.684,
+     76
+    ],
+    "divide": 10.35,
+    "aguanta": [
+     43.421,
+     32.895,
+     53.947,
+     76
+    ],
+    "partida": [
+     -0.13,
+     -0.42,
+     0.164,
+     76
+    ],
+    "ingles_pico": 54.696,
+    "pierde_fr": 1.133,
+    "pierde_azar": 0.088
+   },
+   "8020": {
+    "nombre": "80-20",
+    "mezcla": 80,
+    "tam": "2B",
+    "capa": 23,
+    "capas": 24,
+    "commit": "52d302c840e61e2fa135160dec56bbadbdc91229",
+    "aciertos": 49.123,
+    "n": 84,
+    "pierde": [
+     2.482,
+     2.169,
+     2.815,
+     84
+    ],
+    "divide": 11.97,
+    "aguanta": [
+     41.667,
+     30.952,
+     52.381,
+     84
+    ],
+    "partida": [
+     0.582,
+     0.31,
+     0.869,
+     84
+    ],
+    "ingles_pico": 59.261,
+    "pierde_fr": 1.272,
+    "pierde_azar": 0.061
+   },
+   "7030": {
+    "nombre": "70-30",
+    "mezcla": 70,
+    "tam": "2B",
+    "capa": 23,
+    "capas": 24,
+    "commit": "45336f34108097d374dd2b577e2576b5cbbcf33a",
+    "aciertos": 46.199,
+    "n": 79,
+    "pierde": [
+     2.469,
+     2.124,
+     2.84,
+     79
+    ],
+    "divide": 11.81,
+    "aguanta": [
+     54.43,
+     43.038,
+     64.557,
+     79
+    ],
+    "partida": [
+     0.936,
+     0.645,
+     1.226,
+     79
+    ],
+    "ingles_pico": 52.255,
+    "pierde_fr": 1.612,
+    "pierde_azar": 0.05
+   },
+   "6040": {
+    "nombre": "60-40",
+    "mezcla": 60,
+    "tam": "2B",
+    "capa": 23,
+    "capas": 24,
+    "commit": "93680ce45b8bd8bf090cf483fc4c37d2b206579a",
+    "aciertos": 49.708,
+    "n": 85,
+    "pierde": [
+     2.313,
+     2.015,
+     2.631,
+     85
+    ],
+    "divide": 10.1,
+    "aguanta": [
+     44.706,
+     34.118,
+     55.294,
+     85
+    ],
+    "partida": [
+     0.127,
+     -0.141,
+     0.391,
+     85
+    ],
+    "ingles_pico": 46.339,
+    "pierde_fr": 1.658,
+    "pierde_azar": 0.047
+   },
+   "5050": {
+    "nombre": "50-50",
+    "mezcla": 50,
+    "tam": "2B",
+    "capa": 23,
+    "capas": 24,
+    "commit": "b2396414adbfe11d7cbedbed77571f02f6b1b19d",
+    "aciertos": 49.123,
+    "n": 84,
+    "pierde": [
+     2.575,
+     2.253,
+     2.904,
+     84
+    ],
+    "divide": 13.13,
+    "aguanta": [
+     48.81,
+     38.095,
+     59.524,
+     84
+    ],
+    "partida": [
+     0.982,
+     0.695,
+     1.269,
+     84
+    ],
+    "ingles_pico": 46.376,
+    "pierde_fr": 1.772,
+    "pierde_azar": 0.07
+   },
+   "9b8020": {
+    "nombre": "80-20",
+    "mezcla": 80,
+    "tam": "9B",
+    "capa": 30,
+    "capas": 32,
+    "commit": "66c3229e708857a0bc54070131d4b1762d4f5279",
+    "aciertos": 53.216,
+    "n": 91,
+    "pierde": [
+     3.048,
+     2.631,
+     3.48,
+     91
+    ],
+    "divide": 21.07,
+    "aguanta": [
+     61.538,
+     51.648,
+     71.429,
+     91
+    ],
+    "partida": [
+     2.263,
+     1.988,
+     2.531,
+     91
+    ],
+    "ingles_pico": 82.673,
+    "pierde_fr": 1.227,
+    "pierde_azar": 0.024
+   },
+   "9b6040": {
+    "nombre": "60-40",
+    "mezcla": 60,
+    "tam": "9B",
+    "capa": 30,
+    "capas": 32,
+    "commit": "4c6c7e3267a947885cb62f087361752708cdb4e4",
+    "aciertos": 54.386,
+    "n": 93,
+    "pierde": [
+     2.859,
+     2.508,
+     3.22,
+     93
+    ],
+    "divide": 17.44,
+    "aguanta": [
+     64.516,
+     54.839,
+     74.194,
+     93
+    ],
+    "partida": [
+     2.305,
+     1.997,
+     2.613,
+     93
+    ],
+    "ingles_pico": 73.35,
+    "pierde_fr": 1.392,
+    "pierde_azar": 0.079
+   }
+  },
+  "M2": {
+   "frente": "9010",
+   "pierde_de_mas": [
+    -0.363,
+    -0.631,
+    -0.098,
+    64
+   ],
+   "divide": [
+    11.38,
+    16.35
+   ]
+  },
+  "M1": {
+   "frente": "9010",
+   "ingles_de_mas": [
+    5.29,
+    -2.755,
+    15.424,
+    64
+   ],
+   "picos": [
+    58.848,
+    53.558
+   ]
+  },
+  "M0": {
+   "frente": "9010",
+   "aciertos": [
+    44.444,
+    49.123
+   ]
+  },
+  "tendencia": {
+   "modelos": [
+    "9010",
+    "8020",
+    "7030",
+    "6040",
+    "5050"
+   ],
+   "por_10_puntos_de_ingles": [
+    -0.069,
+    -0.131,
+    -0.008,
+    51
+   ],
+   "pierde": [
+    2.362,
+    2.607,
+    2.528,
+    2.509,
+    2.754
+   ]
+  },
+  "M3": {
+   "ingles_menos_frances": [
+    0.888,
+    0.616,
+    1.168,
+    77
+   ]
+  },
+  "M4": {
+   "8020": {
+    "grande_pierde_de_menos": [
+     -0.589,
+     -0.935,
+     -0.253,
+     75
+    ]
+   },
+   "6040": {
+    "grande_pierde_de_menos": [
+     -0.429,
+     -0.744,
+     -0.122,
+     78
+    ]
+   }
+  }
+ },
+ "veredicto": {
+  "M0": true,
+  "M1": false,
+  "M2": false,
+  "M3": true,
+  "M4": false
+ },
+ "cruc_es_85": {
+  "tarea": "cruc_es",
+  "suelta": "85",
+  "modelos": {
+   "en": {
+    "nombre": "Solo inglés",
+    "mezcla": 100,
+    "tam": "2B",
+    "capa": 20,
+    "capas": 24,
+    "commit": "47007a4556d5284330fb02e678ac60f4a0bd9b8c",
+    "aciertos": 11.111,
+    "n": 19,
+    "pierde": [
+     1.185,
+     0.83,
+     1.63,
+     19
+    ],
+    "divide": 3.27,
+    "aguanta": [
+     47.368,
+     26.316,
+     68.421,
+     19
+    ],
+    "partida": [
+     -0.638,
+     -1.203,
+     -0.006,
+     19
+    ],
+    "ingles_pico": 42.753,
+    "pierde_fr": 0.276,
+    "pierde_azar": -0.014
+   },
+   "9010": {
+    "nombre": "90-10",
+    "mezcla": 90,
+    "tam": "2B",
+    "capa": 20,
+    "capas": 24,
+    "commit": "fd88d9aaac5445fdf57d98496a6792687343e280",
+    "aciertos": 44.444,
+    "n": 76,
+    "pierde": [
+     1.583,
+     1.355,
+     1.821,
+     76
+    ],
+    "divide": 4.87,
+    "aguanta": [
+     56.579,
+     46.053,
+     67.105,
+     76
+    ],
+    "partida": [
+     -0.13,
+     -0.42,
+     0.164,
+     76
+    ],
+    "ingles_pico": 54.696,
+    "pierde_fr": 0.624,
+    "pierde_azar": 0.012
+   },
+   "8020": {
+    "nombre": "80-20",
+    "mezcla": 80,
+    "tam": "2B",
+    "capa": 20,
+    "capas": 24,
+    "commit": "52d302c840e61e2fa135160dec56bbadbdc91229",
+    "aciertos": 49.123,
+    "n": 84,
+    "pierde": [
+     1.94,
+     1.665,
+     2.238,
+     84
+    ],
+    "divide": 6.96,
+    "aguanta": [
+     53.571,
+     42.857,
+     64.286,
+     84
+    ],
+    "partida": [
+     0.582,
+     0.31,
+     0.869,
+     84
+    ],
+    "ingles_pico": 59.261,
+    "pierde_fr": 0.906,
+    "pierde_azar": 0.039
+   },
+   "7030": {
+    "nombre": "70-30",
+    "mezcla": 70,
+    "tam": "2B",
+    "capa": 20,
+    "capas": 24,
+    "commit": "45336f34108097d374dd2b577e2576b5cbbcf33a",
+    "aciertos": 46.199,
+    "n": 79,
+    "pierde": [
+     1.766,
+     1.478,
+     2.083,
+     79
+    ],
+    "divide": 5.85,
+    "aguanta": [
+     62.025,
+     50.633,
+     72.152,
+     79
+    ],
+    "partida": [
+     0.936,
+     0.645,
+     1.226,
+     79
+    ],
+    "ingles_pico": 52.255,
+    "pierde_fr": 1.037,
+    "pierde_azar": 0.031
+   },
+   "6040": {
+    "nombre": "60-40",
+    "mezcla": 60,
+    "tam": "2B",
+    "capa": 20,
+    "capas": 24,
+    "commit": "93680ce45b8bd8bf090cf483fc4c37d2b206579a",
+    "aciertos": 49.708,
+    "n": 85,
+    "pierde": [
+     1.762,
+     1.503,
+     2.037,
+     85
+    ],
+    "divide": 5.82,
+    "aguanta": [
+     55.294,
+     44.706,
+     65.882,
+     85
+    ],
+    "partida": [
+     0.127,
+     -0.141,
+     0.391,
+     85
+    ],
+    "ingles_pico": 46.339,
+    "pierde_fr": 1.208,
+    "pierde_azar": 0.031
+   },
+   "5050": {
+    "nombre": "50-50",
+    "mezcla": 50,
+    "tam": "2B",
+    "capa": 20,
+    "capas": 24,
+    "commit": "b2396414adbfe11d7cbedbed77571f02f6b1b19d",
+    "aciertos": 49.123,
+    "n": 84,
+    "pierde": [
+     1.812,
+     1.578,
+     2.054,
+     84
+    ],
+    "divide": 6.12,
+    "aguanta": [
+     70.238,
+     60.714,
+     79.762,
+     84
+    ],
+    "partida": [
+     0.982,
+     0.695,
+     1.269,
+     84
+    ],
+    "ingles_pico": 46.376,
+    "pierde_fr": 1.174,
+    "pierde_azar": 0.036
+   },
+   "9b8020": {
+    "nombre": "80-20",
+    "mezcla": 80,
+    "tam": "9B",
+    "capa": 27,
+    "capas": 32,
+    "commit": "66c3229e708857a0bc54070131d4b1762d4f5279",
+    "aciertos": 53.216,
+    "n": 91,
+    "pierde": [
+     2.723,
+     2.348,
+     3.107,
+     91
+    ],
+    "divide": 15.23,
+    "aguanta": [
+     65.934,
+     56.044,
+     75.824,
+     91
+    ],
+    "partida": [
+     2.263,
+     1.988,
+     2.531,
+     91
+    ],
+    "ingles_pico": 82.673,
+    "pierde_fr": 1.011,
+    "pierde_azar": 0.025
+   },
+   "9b6040": {
+    "nombre": "60-40",
+    "mezcla": 60,
+    "tam": "9B",
+    "capa": 27,
+    "capas": 32,
+    "commit": "4c6c7e3267a947885cb62f087361752708cdb4e4",
+    "aciertos": 54.386,
+    "n": 93,
+    "pierde": [
+     2.645,
+     2.322,
+     2.975,
+     93
+    ],
+    "divide": 14.08,
+    "aguanta": [
+     66.667,
+     56.989,
+     76.344,
+     93
+    ],
+    "partida": [
+     2.305,
+     1.997,
+     2.613,
+     93
+    ],
+    "ingles_pico": 73.35,
+    "pierde_fr": 1.254,
+    "pierde_azar": 0.063
+   }
+  },
+  "M2": {
+   "frente": "9010",
+   "pierde_de_mas": [
+    -0.337,
+    -0.539,
+    -0.136,
+    64
+   ],
+   "divide": [
+    5.13,
+    7.18
+   ]
+  },
+  "M1": {
+   "frente": "9010",
+   "ingles_de_mas": [
+    5.29,
+    -2.755,
+    15.424,
+    64
+   ],
+   "picos": [
+    58.848,
+    53.558
+   ]
+  },
+  "M0": {
+   "frente": "9010",
+   "aciertos": [
+    44.444,
+    49.123
+   ]
+  },
+  "tendencia": {
+   "modelos": [
+    "9010",
+    "8020",
+    "7030",
+    "6040",
+    "5050"
+   ],
+   "por_10_puntos_de_ingles": [
+    -0.064,
+    -0.11,
+    -0.018,
+    51
+   ],
+   "pierde": [
+    1.583,
+    1.96,
+    1.817,
+    1.911,
+    1.927
+   ]
+  },
+  "M3": {
+   "ingles_menos_frances": [
+    0.712,
+    0.529,
+    0.903,
+    77
+   ]
+  },
+  "M4": {
+   "8020": {
+    "grande_pierde_de_menos": [
+     -0.8,
+     -1.122,
+     -0.485,
+     75
+    ]
+   },
+   "6040": {
+    "grande_pierde_de_menos": [
+     -0.755,
+     -1.053,
+     -0.468,
+     78
+    ]
+   }
+  }
+ },
+ "fr>es_85": {
+  "tarea": "fr>es",
+  "suelta": "85",
+  "modelos": {
+   "en": {
+    "nombre": "Solo inglés",
+    "mezcla": 100,
+    "tam": "2B",
+    "capa": 20,
+    "capas": 24,
+    "commit": "47007a4556d5284330fb02e678ac60f4a0bd9b8c",
+    "aciertos": 26.901,
+    "n": 46,
+    "pierde": [
+     0.572,
+     0.405,
+     0.743,
+     46
+    ],
+    "divide": 1.77,
+    "aguanta": [
+     93.478,
+     84.783,
+     100.0,
+     46
+    ],
+    "partida": [
+     0.091,
+     -0.259,
+     0.439,
+     46
+    ],
+    "ingles_pico": 49.797,
+    "pierde_fr": 0.134,
+    "pierde_azar": -0.027
+   },
+   "9010": {
+    "nombre": "90-10",
+    "mezcla": 90,
+    "tam": "2B",
+    "capa": 20,
+    "capas": 24,
+    "commit": "fd88d9aaac5445fdf57d98496a6792687343e280",
+    "aciertos": 52.047,
+    "n": 89,
+    "pierde": [
+     0.977,
+     0.817,
+     1.142,
+     89
+    ],
+    "divide": 2.66,
+    "aguanta": [
+     83.146,
+     75.281,
+     91.011,
+     89
+    ],
+    "partida": [
+     1.445,
+     1.12,
+     1.771,
+     89
+    ],
+    "ingles_pico": 67.47,
+    "pierde_fr": 0.417,
+    "pierde_azar": 0.001
+   },
+   "8020": {
+    "nombre": "80-20",
+    "mezcla": 80,
+    "tam": "2B",
+    "capa": 20,
+    "capas": 24,
+    "commit": "52d302c840e61e2fa135160dec56bbadbdc91229",
+    "aciertos": 56.14,
+    "n": 96,
+    "pierde": [
+     1.253,
+     1.073,
+     1.439,
+     96
+    ],
+    "divide": 3.5,
+    "aguanta": [
+     91.667,
+     85.417,
+     96.875,
+     96
+    ],
+    "partida": [
+     1.888,
+     1.579,
+     2.196,
+     96
+    ],
+    "ingles_pico": 75.685,
+    "pierde_fr": 0.614,
+    "pierde_azar": 0.036
+   },
+   "7030": {
+    "nombre": "70-30",
+    "mezcla": 70,
+    "tam": "2B",
+    "capa": 20,
+    "capas": 24,
+    "commit": "45336f34108097d374dd2b577e2576b5cbbcf33a",
+    "aciertos": 56.14,
+    "n": 96,
+    "pierde": [
+     1.086,
+     0.895,
+     1.286,
+     96
+    ],
+    "divide": 2.96,
+    "aguanta": [
+     94.792,
+     89.583,
+     98.958,
+     96
+    ],
+    "partida": [
+     2.268,
+     1.991,
+     2.535,
+     96
+    ],
+    "ingles_pico": 68.46,
+    "pierde_fr": 0.658,
+    "pierde_azar": 0.05
+   },
+   "6040": {
+    "nombre": "60-40",
+    "mezcla": 60,
+    "tam": "2B",
+    "capa": 20,
+    "capas": 24,
+    "commit": "93680ce45b8bd8bf090cf483fc4c37d2b206579a",
+    "aciertos": 56.14,
+    "n": 96,
+    "pierde": [
+     1.294,
+     1.092,
+     1.499,
+     96
+    ],
+    "divide": 3.65,
+    "aguanta": [
+     92.708,
+     87.5,
+     97.917,
+     96
+    ],
+    "partida": [
+     2.292,
+     2.004,
+     2.577,
+     96
+    ],
+    "ingles_pico": 63.031,
+    "pierde_fr": 0.848,
+    "pierde_azar": 0.014
+   },
+   "5050": {
+    "nombre": "50-50",
+    "mezcla": 50,
+    "tam": "2B",
+    "capa": 20,
+    "capas": 24,
+    "commit": "b2396414adbfe11d7cbedbed77571f02f6b1b19d",
+    "aciertos": 56.14,
+    "n": 96,
+    "pierde": [
+     1.016,
+     0.841,
+     1.194,
+     96
+    ],
+    "divide": 2.76,
+    "aguanta": [
+     94.792,
+     89.583,
+     98.958,
+     96
+    ],
+    "partida": [
+     2.843,
+     2.533,
+     3.143,
+     96
+    ],
+    "ingles_pico": 50.355,
+    "pierde_fr": 0.737,
+    "pierde_azar": 0.031
+   },
+   "9b8020": {
+    "nombre": "80-20",
+    "mezcla": 80,
+    "tam": "9B",
+    "capa": 27,
+    "capas": 32,
+    "commit": "66c3229e708857a0bc54070131d4b1762d4f5279",
+    "aciertos": 56.725,
+    "n": 97,
+    "pierde": [
+     1.635,
+     1.408,
+     1.867,
+     97
+    ],
+    "divide": 5.13,
+    "aguanta": [
+     94.845,
+     89.691,
+     98.969,
+     97
+    ],
+    "partida": [
+     3.061,
+     2.808,
+     3.311,
+     97
+    ],
+    "ingles_pico": 91.46,
+    "pierde_fr": 0.593,
+    "pierde_azar": 0.048
+   },
+   "9b6040": {
+    "nombre": "60-40",
+    "mezcla": 60,
+    "tam": "9B",
+    "capa": 27,
+    "capas": 32,
+    "commit": "4c6c7e3267a947885cb62f087361752708cdb4e4",
+    "aciertos": 56.14,
+    "n": 96,
+    "pierde": [
+     1.564,
+     1.389,
+     1.743,
+     96
+    ],
+    "divide": 4.78,
+    "aguanta": [
+     96.875,
+     92.708,
+     100.0,
+     96
+    ],
+    "partida": [
+     3.323,
+     3.061,
+     3.583,
+     96
+    ],
+    "ingles_pico": 81.011,
+    "pierde_fr": 0.728,
+    "pierde_azar": 0.069
+   }
+  },
+  "M2": {
+   "frente": "9010",
+   "pierde_de_mas": [
+    -0.125,
+    -0.316,
+    0.061,
+    85
+   ],
+   "divide": [
+    2.65,
+    3.0
+   ]
+  },
+  "M1": {
+   "frente": "9010",
+   "ingles_de_mas": [
+    15.249,
+    7.889,
+    24.56,
+    85
+   ],
+   "picos": [
+    67.504,
+    52.254
+   ]
+  },
+  "M0": {
+   "frente": "9010",
+   "aciertos": [
+    52.047,
+    56.14
+   ]
+  },
+  "tendencia": {
+   "modelos": [
+    "9010",
+    "8020",
+    "7030",
+    "6040",
+    "5050"
+   ],
+   "por_10_puntos_de_ingles": [
+    -0.033,
+    -0.077,
+    0.011,
+    83
+   ],
+   "pierde": [
+    0.975,
+    1.295,
+    1.124,
+    1.373,
+    1.103
+   ]
+  },
+  "M3": {
+   "ingles_menos_frances": [
+    0.311,
+    0.156,
+    0.464,
+    89
+   ]
+  },
+  "M4": {
+   "8020": {
+    "grande_pierde_de_menos": [
+     -0.365,
+     -0.553,
+     -0.183,
+     92
+    ]
+   },
+   "6040": {
+    "grande_pierde_de_menos": [
+     -0.292,
+     -0.46,
+     -0.124,
+     90
+    ]
+   }
+  }
+ },
+ "fr>es_95": {
+  "tarea": "fr>es",
+  "suelta": "95",
+  "modelos": {
+   "en": {
+    "nombre": "Solo inglés",
+    "mezcla": 100,
+    "tam": "2B",
+    "capa": 23,
+    "capas": 24,
+    "commit": "47007a4556d5284330fb02e678ac60f4a0bd9b8c",
+    "aciertos": 26.901,
+    "n": 46,
+    "pierde": [
+     1.096,
+     0.855,
+     1.347,
+     46
+    ],
+    "divide": 2.99,
+    "aguanta": [
+     78.261,
+     65.217,
+     89.13,
+     46
+    ],
+    "partida": [
+     0.091,
+     -0.259,
+     0.439,
+     46
+    ],
+    "ingles_pico": 49.797,
+    "pierde_fr": 0.469,
+    "pierde_azar": -0.006
+   },
+   "9010": {
+    "nombre": "90-10",
+    "mezcla": 90,
+    "tam": "2B",
+    "capa": 23,
+    "capas": 24,
+    "commit": "fd88d9aaac5445fdf57d98496a6792687343e280",
+    "aciertos": 52.047,
+    "n": 89,
+    "pierde": [
+     1.664,
+     1.427,
+     1.914,
+     89
+    ],
+    "divide": 5.28,
+    "aguanta": [
+     75.281,
+     66.292,
+     84.27,
+     89
+    ],
+    "partida": [
+     1.445,
+     1.12,
+     1.771,
+     89
+    ],
+    "ingles_pico": 67.47,
+    "pierde_fr": 0.858,
+    "pierde_azar": 0.038
+   },
+   "8020": {
+    "nombre": "80-20",
+    "mezcla": 80,
+    "tam": "2B",
+    "capa": 23,
+    "capas": 24,
+    "commit": "52d302c840e61e2fa135160dec56bbadbdc91229",
+    "aciertos": 56.14,
+    "n": 96,
+    "pierde": [
+     1.925,
+     1.683,
+     2.175,
+     96
+    ],
+    "divide": 6.86,
+    "aguanta": [
+     85.417,
+     78.125,
+     91.667,
+     96
+    ],
+    "partida": [
+     1.888,
+     1.579,
+     2.196,
+     96
+    ],
+    "ingles_pico": 75.685,
+    "pierde_fr": 1.04,
+    "pierde_azar": 0.029
+   },
+   "7030": {
+    "nombre": "70-30",
+    "mezcla": 70,
+    "tam": "2B",
+    "capa": 23,
+    "capas": 24,
+    "commit": "45336f34108097d374dd2b577e2576b5cbbcf33a",
+    "aciertos": 56.14,
+    "n": 96,
+    "pierde": [
+     1.852,
+     1.578,
+     2.136,
+     96
+    ],
+    "divide": 6.37,
+    "aguanta": [
+     90.625,
+     84.375,
+     95.833,
+     96
+    ],
+    "partida": [
+     2.268,
+     1.991,
+     2.535,
+     96
+    ],
+    "ingles_pico": 68.46,
+    "pierde_fr": 1.229,
+    "pierde_azar": 0.076
+   },
+   "6040": {
+    "nombre": "60-40",
+    "mezcla": 60,
+    "tam": "2B",
+    "capa": 23,
+    "capas": 24,
+    "commit": "93680ce45b8bd8bf090cf483fc4c37d2b206579a",
+    "aciertos": 56.14,
+    "n": 96,
+    "pierde": [
+     2.075,
+     1.792,
+     2.357,
+     96
+    ],
+    "divide": 7.96,
+    "aguanta": [
+     82.292,
+     73.958,
+     89.583,
+     96
+    ],
+    "partida": [
+     2.292,
+     2.004,
+     2.577,
+     96
+    ],
+    "ingles_pico": 63.031,
+    "pierde_fr": 1.399,
+    "pierde_azar": 0.036
+   },
+   "5050": {
+    "nombre": "50-50",
+    "mezcla": 50,
+    "tam": "2B",
+    "capa": 23,
+    "capas": 24,
+    "commit": "b2396414adbfe11d7cbedbed77571f02f6b1b19d",
+    "aciertos": 56.14,
+    "n": 96,
+    "pierde": [
+     1.924,
+     1.65,
+     2.201,
+     96
+    ],
+    "divide": 6.85,
+    "aguanta": [
+     87.5,
+     80.208,
+     93.75,
+     96
+    ],
+    "partida": [
+     2.843,
+     2.533,
+     3.143,
+     96
+    ],
+    "ingles_pico": 50.355,
+    "pierde_fr": 1.501,
+    "pierde_azar": 0.057
+   },
+   "9b8020": {
+    "nombre": "80-20",
+    "mezcla": 80,
+    "tam": "9B",
+    "capa": 30,
+    "capas": 32,
+    "commit": "66c3229e708857a0bc54070131d4b1762d4f5279",
+    "aciertos": 56.725,
+    "n": 97,
+    "pierde": [
+     1.988,
+     1.713,
+     2.267,
+     97
+    ],
+    "divide": 7.3,
+    "aguanta": [
+     88.66,
+     82.474,
+     94.845,
+     97
+    ],
+    "partida": [
+     3.061,
+     2.808,
+     3.311,
+     97
+    ],
+    "ingles_pico": 91.46,
+    "pierde_fr": 0.795,
+    "pierde_azar": 0.045
+   },
+   "9b6040": {
+    "nombre": "60-40",
+    "mezcla": 60,
+    "tam": "9B",
+    "capa": 30,
+    "capas": 32,
+    "commit": "4c6c7e3267a947885cb62f087361752708cdb4e4",
+    "aciertos": 56.14,
+    "n": 96,
+    "pierde": [
+     1.851,
+     1.63,
+     2.077,
+     96
+    ],
+    "divide": 6.37,
+    "aguanta": [
+     95.833,
+     91.667,
+     98.958,
+     96
+    ],
+    "partida": [
+     3.323,
+     3.061,
+     3.583,
+     96
+    ],
+    "ingles_pico": 81.011,
+    "pierde_fr": 0.892,
+    "pierde_azar": 0.093
+   }
+  },
+  "M2": {
+   "frente": "9010",
+   "pierde_de_mas": [
+    -0.383,
+    -0.611,
+    -0.162,
+    85
+   ],
+   "divide": [
+    5.41,
+    7.93
+   ]
+  },
+  "M1": {
+   "frente": "9010",
+   "ingles_de_mas": [
+    15.249,
+    7.889,
+    24.56,
+    85
+   ],
+   "picos": [
+    67.504,
+    52.254
+   ]
+  },
+  "M0": {
+   "frente": "9010",
+   "aciertos": [
+    52.047,
+    56.14
+   ]
+  },
+  "tendencia": {
+   "modelos": [
+    "9010",
+    "8020",
+    "7030",
+    "6040",
+    "5050"
+   ],
+   "por_10_puntos_de_ingles": [
+    -0.095,
+    -0.145,
+    -0.043,
+    83
+   ],
+   "pierde": [
+    1.703,
+    2.019,
+    1.939,
+    2.21,
+    2.082
+   ]
+  },
+  "M3": {
+   "ingles_menos_frances": [
+    0.467,
+    0.192,
+    0.735,
+    89
+   ]
+  },
+  "M4": {
+   "8020": {
+    "grande_pierde_de_menos": [
+     -0.037,
+     -0.251,
+     0.176,
+     92
+    ]
+   },
+   "6040": {
+    "grande_pierde_de_menos": [
+     0.211,
+     0.019,
+     0.401,
+     90
+    ]
+   }
+  }
+ }
+}

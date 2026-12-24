@@ -19,6 +19,7 @@ Mario Díaz Gómez, diciembre de 2026. Código, mediciones y comprobaciones hech
 - Un concepto sacado de un texto en euskera, catalán o gallego funciona trasplantado al crucigrama en español.
 - Latxa 8B es Llama 8B después de leer euskera (la Latxa más nueva ya está hecha sobre Qwen 3.5 y no entra aquí). Al escribir en euskera sin la palabra inglesa, Llama conserva 69 de cada 100 y Latxa 91. Casi todo es que va más segura:
   el inglés le hace casi la misma falta. Se separa en el segundo estudio, `gemelas/`, con copias que solo se diferencian en la lengua que han leído.
+- Leer menos inglés desde el principio tampoco suelta: lo mide el tercer estudio, `mezclas/`, con la misma IA de OpenEuroLLM entrenada seis veces con más o menos inglés.
 
 ## Resultados
 

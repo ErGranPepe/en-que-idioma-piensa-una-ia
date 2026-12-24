@@ -16,6 +16,7 @@ Cubre la familia Llama (Salamandra, ALIA, Llama 3, Latxa), Qwen3 y Ministral.
 """
 import json, math, os, hashlib, threading, time
 from concurrent.futures import ThreadPoolExecutor
+import mmap
 import requests, torch
 import torch.nn.functional as F
 from safetensors import safe_open
@@ -23,6 +24,7 @@ from safetensors import safe_open
 torch.set_num_threads(int(os.environ.get('HILOS', '2')))
 torch.set_grad_enabled(False)
 torch.set_flush_denormal(True)          # los números casi cero van a cero: exp() es 10 veces más rápida
+torch.serialization.set_default_mmap_options(mmap.MAP_SHARED)    # los .bin se proyectan sin reservar memoria: los de 17 GB no caben de otro modo (solo se leen)
 HF = 'https://huggingface.co'
 BF = torch.bfloat16
 
@@ -41,6 +43,9 @@ class Pesos:
             self.mapa = json.loads(self.texto('model.safetensors.index.json'))['weight_map']
         elif 'pytorch_model.bin.index.json' in self.arbol:       # formato antiguo de PyTorch (copias de Llama 2)
             self.mapa = json.loads(self.texto('pytorch_model.bin.index.json'))['weight_map']
+        elif 'pytorch_model.bin' in self.arbol and 'model.safetensors' not in self.arbol:      # un solo fichero de PyTorch (las datamix de OpenEuroLLM)
+            f = self.traer('pytorch_model.bin')
+            self.mapa = {k: 'pytorch_model.bin' for k in torch.load(f, mmap=True, weights_only=True, map_location='cpu')}
         else:
             f = self.traer('model.safetensors')
             with safe_open(f, 'pt') as a:
